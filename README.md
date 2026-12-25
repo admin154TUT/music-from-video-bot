@@ -6,8 +6,6 @@
 
 **Bot:** [@track_from_video_bot](https://t.me/track_from_video_bot?start=s_gh)
 
-**Как вытащить музыку из видео:** https://sunomp3.net/kak-vytashchit-muzyku-iz-video.html
-
 ## Features
 
 - YouTube, TikTok, Reels, Shorts, VK
