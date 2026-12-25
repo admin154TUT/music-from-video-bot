@@ -1,8 +1,8 @@
-# Скачать музыку из видео • звук, песня, MP3 онлайн бесплатно — @track_from_video_bot
+# Скачать музыку из видео — @track_from_video_bot
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@track_from_video_bot-2CA5E0?logo=telegram)](https://t.me/track_from_video_bot?start=s_gh)
 
-**Скачать музыку из видео • звук, песня, MP3 онлайн бесплатно** (@track_from_video_bot) extracts the soundtrack from a video link: YouTube, TikTok, Reels, Shorts, VK. Send the link — get MP3 with cover art and tags.
+**Скачать музыку из видео** (@track_from_video_bot) extracts the soundtrack from a video link: YouTube, TikTok, Reels, Shorts, VK. Send the link — get MP3 with cover art and tags.
 
 **Bot:** [@track_from_video_bot](https://t.me/track_from_video_bot?start=s_gh)
 
